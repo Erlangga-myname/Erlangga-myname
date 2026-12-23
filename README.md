@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f4c75,100:00adb5&height=220&section=header&text=Erlangga&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Odoo%20%26%20SIMRS%20Specialist&descSize=18&descAlignY=60&descColor=dbeafe&animation=twinkling" alt="Erlangga Header Banner" />
+  <img width="100%" src="./assets/header.svg" alt="Erlangga Header Banner" />
 </div>
 
 <!-- Animated Typing SVG -->
@@ -127,5 +127,5 @@
 
 <!-- Animated Footer Wave -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00adb5,50:0f4c75,100:0d1117&height=120&section=footer" alt="Footer Wave" />
+  <img width="100%" src="./assets/footer.svg" alt="Footer Wave" />
 </div>

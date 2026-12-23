@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="100%" height="120">
+  <defs>
+    <linearGradient id="fgrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00adb5">
+        <animate attributeName="stop-color" values="#00adb5;#38bdf8;#00adb5" dur="10s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#0f4c75" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#fgrad)" opacity="0.55" d="M0,45 C260,95 480,10 740,55 C960,95 1100,25 1200,50 L1200,120 L0,120 Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="
+        M0,45 C260,95 480,10 740,55 C960,95 1100,25 1200,50 L1200,120 L0,120 Z;
+        M0,60 C240,15 500,90 760,40 C980,10 1100,75 1200,45 L1200,120 L0,120 Z;
+        M0,45 C260,95 480,10 740,55 C960,95 1100,25 1200,50 L1200,120 L0,120 Z
+      " />
+  </path>
+
+  <path fill="url(#fgrad)" d="M0,65 C280,25 520,100 820,60 C1000,35 1120,80 1200,60 L1200,120 L0,120 Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="
+        M0,65 C280,25 520,100 820,60 C1000,35 1120,80 1200,60 L1200,120 L0,120 Z;
+        M0,55 C260,95 540,25 840,70 C1020,95 1120,40 1200,70 L1200,120 L0,120 Z;
+        M0,65 C280,25 520,100 820,60 C1000,35 1120,80 1200,60 L1200,120 L0,120 Z
+      " />
+  </path>
+</svg>
